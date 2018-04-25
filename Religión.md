@@ -8,7 +8,6 @@ Si bien la religión principal en Dubái es el Islam existe un amplio respeto ha
 
 En lo que respecta a los extranjeros, no existen prejuicios en torno a sus costumbres religiosas y sociales: sólo se les recomienda el uso de ropa no sugerente; aunque es un lugar mucho más tolerante con la vestimenta de las mujeres con respecto al resto de naciones que forman el Golfo Pérsico.
 
-enter image description here
 
 La religión que se profesa en Dubai y por sobretodo en UAE es el Islam, aunque no están prohibidas las prácticas de otras religiones, ya que como se menciono, el 90% de la población somos expatriados. Pero si vivimos acá debemos aprender algo sobre el Islam y respetar sus tradiciones, para esto les explicaré algunos puntos de esta religión que no es tan conocida para nosotros.
 
@@ -16,7 +15,6 @@ Primero hay que tener en cuenta que los seguidores de la fe islámica son denomi
 
 "Si hablamos del Sagrado Corán, estaremos hablando de la palabra de Dios o Biblia para nosotros, pero para ellos no es lo mismo, ya que mencionan que la Biblia fue un escrito posterior al Corán. Este último establece normas para todos los aspectos de la vida y; es considerada la palabra directa de Dios y verdad final."
 
-enter image description here
 
 Hay cinco pilares del Islam:
 
