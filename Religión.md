@@ -1,5 +1,7 @@
 # Cual es su religión?
 
+![enter image description here](http://4.bp.blogspot.com/-2yOI-ItpTiA/TdjKqyWDAkI/AAAAAAAAAag/4a-gELsDFmk/s1600/coran.jpg)
+
 La religión oficial es la islámica. Los no musulmanes no tienen permitido entrar en sus innumerables mezquitas, salvo la situada en Jumeirah Beach Road, que se puede visitar. Pero, si tienes ocasión, no dejes de conducir hasta Abu Dhabi y ver la gran mezquita, que es una maravilla.
 
 Si bien la religión principal en Dubái es el Islam existe un amplio respeto hacia otras religiones; de hecho, en la misma ciudad hay templos cristianos y budistas. Las leyes son flexibles en este aspecto; el único requisito es que los ritos se realicen en los lugares públicos propiciados para ello a fin de que no se interfiera con las costumbres pautadas por el islam; no obstante, todos los religiosos pueden vivir y ejercer su fe en total libertad.
